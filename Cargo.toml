@@ -1,0 +1,11 @@
+[package]
+name = "mtv-newsletter-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ureq = "2.5.0"
+scraper = "0.18"
+cron = "0.12"
+serde = "1.0.228"
+serde_json = "1.0.145"
